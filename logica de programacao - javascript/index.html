@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classificador de Nível De Herói</title>
+    <link rel="stylesheet" href="./assets/index.css">
+</head>
+
+<body>
+    <div class="box" id="form">
+        <form class="box__form" onsubmit=" return false;">
+
+            <legend>Consulte o nível do seu Herói</legend>
+
+            <label class="box__title" for="username">Nome do Herói:</label>
+            <input class="box__user" type="text" id="username" name="username">
+            <label class="box__title" for="userxp">XP do Herói:</label>
+            <input class="box__user" type="text" id="userxp" name="userxp">
+            <input class="box__button" type="submit" value="Consultar" onclick="consultarNivel()">
+
+        </form>
+    </div>
+    </section>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="./assets/index.js"></script>
+</body>
+
+</html>
